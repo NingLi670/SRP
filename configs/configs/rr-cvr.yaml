@@ -1,0 +1,20 @@
+batch_size: 105
+conv:
+  num_heads: 4
+dropout: 0.40550235469003215
+enable_temporal_sampling: true
+epochs: 100
+eval_batch_size: 4096
+eval_trials: 3
+fanouts:
+- 20
+- 20
+feat_encode_size: 82
+hid_size: 185
+lr: 0.0002307457162167062
+predictor:
+  dropout: 0.06169360616497577
+  hid_size: 70
+  num_layers: 2
+time_budget: 3600
+K: 1

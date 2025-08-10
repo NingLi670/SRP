@@ -1,0 +1,33 @@
+configs:
+
+- index: amazon
+  columns: {
+    Product: [brand, category, description, price, title],
+    Review: key,
+  }
+
+- index: retailrocket
+  columns: {
+    views: key,
+  }
+
+- index: outbrain-small
+  columns: {
+    Promoted: all,
+    Events: all, 
+    Clicks: key,
+  }
+
+- index: stackexchange
+  columns: {
+    Users: [AboutMe, Location],
+    Posts: [Body, PostTypeId, Title, AcceptedAnswerId, LastEditorUserId, OwnerUserId, ParentId],
+  }
+
+- index: seznam
+  columns: {
+    Client: [kraj, obor],
+    Dobito: [client_id, kc_dobito, DAY(date), DAYOFWEEK(date), MONTH(date), YEAR(date)],
+    Probehnuto: [client_id, kc_proklikano, DAY(date), DAYOFWEEK(date), MONTH(date), YEAR(date)],
+    ProbehnutoMimoPenezenku: [client_id, probehla_inzerce_mimo_penezenku, DAY(date), DAYOFWEEK(date), MONTH(date), YEAR(date)],
+  }

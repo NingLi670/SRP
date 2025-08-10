@@ -1,0 +1,15 @@
+dfs:
+  max_depth : 2
+  use_cutoff_time : True
+  agg_primitives : [
+    "max",
+    "min",
+    "mean",
+    "count",
+    "mode",
+    "concat",
+    "join",
+    "arraymax",
+    "arraymin",
+    "arraymean",
+  ]
